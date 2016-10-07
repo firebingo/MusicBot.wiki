@@ -31,10 +31,10 @@ Add a song to the queue, or add the first youtube result for the provided search
 Arguments:
 
 * `<song link>` A link to some song. Links are not limited to youtube, see this FAQ entry.
-* * Example: `!play https://www.youtube.com/watch?v=gbv-yqqmLH0`
+⋅⋅* Example: `!play https://www.youtube.com/watch?v=gbv-yqqmLH0`
 * or...
-* `<song text to search for>` Some search query you want the bot to look up on youtube.
-* * Example: `!play I ran seagulls will play I Ran by A Flock of Seagulls.`
+⋅⋅* `<song text to search for>` Some search query you want the bot to look up on youtube.
+* Example: `!play I ran seagulls will play I Ran by A Flock of Seagulls.`
 !queue
 
 Prints the bot's current queue in chat.
