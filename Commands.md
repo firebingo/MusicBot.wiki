@@ -12,26 +12,29 @@ Note: Possible exception or caveat that the user should take note of when using 
 
 ## Commands
 
-### `!help [command]
+### `!help [command]`
 
-Prints a basic list of commands, or info on a command if `[command] is specified. Also links back to this page.
+Prints a basic list of commands, or info on a command if `[command]` is specified. Also links back to this page.
 
 Arguments:
 
-`[command]` A command to print more info on.
-!play <song link>
+* `[command]` A command to print more info on.
 
-!play <song text to search for>
+***
+
+### `!play <song link>`
+
+### `!play <song text to search for>`
 
 Add a song to the queue, or add the first youtube result for the provided search text.
 
 Arguments:
 
-<song link> A link to some song. Links are not limited to youtube, see this FAQ entry.
-Example: !play https://www.youtube.com/watch?v=gbv-yqqmLH0
-or...
-<song text to search for> Some search query you want the bot to look up on youtube.
-Example: !play I ran seagulls will play I Ran by A Flock of Seagulls.
+* `<song link>` A link to some song. Links are not limited to youtube, see this FAQ entry.
+* * Example: `!play https://www.youtube.com/watch?v=gbv-yqqmLH0`
+* or...
+* `<song text to search for>` Some search query you want the bot to look up on youtube.
+* * Example: `!play I ran seagulls will play I Ran by A Flock of Seagulls.`
 !queue
 
 Prints the bot's current queue in chat.
