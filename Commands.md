@@ -10,15 +10,15 @@ When using arguments, do not include the brackets ([ ] or < >). These are for in
 
 Note: Possible exception or caveat that the user should take note of when using the command. For example: !command is not a real command, just a place holder to demonstrate the command format. Users should also note that if they have changed the command prefix, that their commands will start with that instead of ! (Ex. >help, >play, >id)
 
-Commands
+## Commands
 
-!help [command]
+### `!help [command]
 
-Prints a basic list of commands, or info on a command if [command] is specified. Also links back to this page.
+Prints a basic list of commands, or info on a command if `[command] is specified. Also links back to this page.
 
 Arguments:
 
-[command] A command to print more info on.
+`[command]` A command to print more info on.
 !play <song link>
 
 !play <song text to search for>
