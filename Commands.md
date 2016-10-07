@@ -1,6 +1,6 @@
 ## Format
 
-`!command [optional argument] [multiple | choice | argument] <required argument>`
+### `!command [optional argument] [multiple | choice | argument] <required argument>`
 
 Basic description of what the command does. Additional information may be provided.
 
