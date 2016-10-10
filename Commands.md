@@ -128,16 +128,6 @@ Arguments:
 
 ***
 
-### `!id [@user]`
-
-Prints the user's id in chat, or prints the id of the specified user.
-
-Arguments:
-
-* `[@user]` Optionally specify to print another user's id. Must be a mention.
-
-***
-
 ### `!listids`
 
 DMs the user a list of ids on the server. This command is used to assist in setting up permissions, specifically the `GrantToRole` option, and to obtain voice channel IDs.
