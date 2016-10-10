@@ -115,18 +115,6 @@ The bot can move between voice channels on a server (that it has permission to j
 
 ***
 
-### `!clean <amount>`
-
-Search through `amount` of messages and remove any sent by the bot. If the bot has Manage Messages permission in the channel, the bot will also remove message that invoked bot commands (messages that were commands for the bot, `!play`, `!np`, etc).
-
-**Note:** `amount` is not how many messages to remove, it's how many messages to search through to remove.
-
-Arguments:
-
-* <amount> Number of messages to _search through_ to remove the bots own messages (and messages invoking the bot if the bot has **Manage Messages** permissions). Defaults to 100 messages.
-
-***
-
 ### `!blacklist <status> <@user1>...`
 
 Add or remove users from the bot blacklist. Blacklisted users cannot use any bot commands. This overrides any permissions settings set in `permissions.ini`. The owner cannot be blacklisted. Multiple users can be specified in the command.
