@@ -66,7 +66,7 @@ Arguments:
 
 * [service] Optionally specify a service to search for videos on. The default is youtube, but it can be any of the following (the short ones are abbreviations):
   * youtube, soundcloud, yahoo, or yt, sc, yh if you don't want to type the whole thing.
-  * You can also use sy as a service to search for local music.
+  * You can also use sy as a service to search for local music. (Wrap song title in quotes).
 * [number] Optionally specify a number of video results to prompt. The default is 3 and is limited to 10.
 
 ***
