@@ -114,38 +114,3 @@ The bot can move between voice channels on a server (that it has permission to j
 **Note:** Typically, you don't need to use this command if you enable the `AutoSummon` option. That makes the bot attempt to join the owner's voice channel on startup. Alternatively, use the `AutojoinChannels` option.
 
 ***
-
-### `!blacklist <status> <@user1>...`
-
-Add or remove users from the bot blacklist. Blacklisted users cannot use any bot commands. This overrides any permissions settings set in `permissions.ini`. The owner cannot be blacklisted. Multiple users can be specified in the command.
-
-**Note:** Remember to @mention the user when using this command.
-
-Arguments:
-
-* `<status>` Whether to add or remove users. Accepted values are `+`, `-`, `add`, and `remove`.
-* `<@user1>...` Target users. Must be mentions.
-
-***
-
-### `!listids`
-
-DMs the user a list of ids on the server. This command is used to assist in setting up permissions, specifically the `GrantToRole` option, and to obtain voice channel IDs.
-
-***
-
-### `!perms`
-
-DMs the user their permissions on the server. Helpful for figuring out what they can and can't do _without spamming every command to see if it works._
-
-***
-
-### `!pldump <playlist>`
-
-Collects URLs from a YouTube playlist or Soundcloud set and dumps them into a text file to allow use in an autoplaylist.
-
-**Note:** Other playlist sources may be supported, but if one isn't, please mention it in the help server or make an issue so it can be added.
-
-Arguments:
-
-* `<playlist>` The link to a YouTube playlist or Soundcloud set.
